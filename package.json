@@ -28,7 +28,7 @@
     "@rollup/plugin-node-resolve": "^16.0.1",
     "@rollup/plugin-terser": "^1.0.0",
     "@shexjs/parser": "^1.0.0-alpha.28",
-    "respec": "^32.2.3",
+    "respec": "^32.8.1",
     "rollup": "^4.59.0",
     "vnu-jar": "^21.10.12"
   }
