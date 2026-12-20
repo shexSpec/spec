@@ -31,7 +31,7 @@
     "@shexjs/parser": "^1.0.0-alpha.33",
     "jsdom": "^31.3.0",
     "respec": "^37.11.1",
-    "rollup": "^4.59.0",
+    "rollup": "^5.0.0",
     "vnu-jar": "^26.12.17"
   }
 }
