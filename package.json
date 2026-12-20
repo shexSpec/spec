@@ -10,7 +10,8 @@
   "scripts": {
     "build": "respec -s index.html -o index.html.built.html --verbose --timeout 20",
     "rollup": "rollup --config rollup.config.js",
-    "test": "java -jar ./node_modules/vnu-jar/build/dist/vnu.jar --also-check-css index.html.built.html"
+    "test": "java -jar ./node_modules/vnu-jar/build/dist/vnu.jar --also-check-css index.html.built.html",
+    "test:js": "node --test \"test/*.test.mjs\""
   },
   "repository": {
     "type": "git",
@@ -28,6 +29,7 @@
     "@rollup/plugin-node-resolve": "^16.0.1",
     "@rollup/plugin-terser": "^1.0.0",
     "@shexjs/parser": "^1.0.0-alpha.28",
+    "jsdom": "^31.3.0",
     "respec": "^37.5.0",
     "rollup": "^4.59.0",
     "vnu-jar": "^21.10.12"
