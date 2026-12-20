@@ -191,20 +191,24 @@ function initPinHighlights () {
   });
 }
 
-function toggleGrammar () {
-  const labels = [
-    "Display grammar only", "Display semantic actions"
-  ];
-  var state = labels.indexOf($("#toggleGrammar").text());
-  var sel = $(".grammarTable tr").not($("tr[style='vertical-align: baseline']"));
-  if (state === 0) {
-    state = 1;
-    sel.hide();
-  } else {
-    state = 0;
+const GrammarToggleLabels = [
+  "Display grammar only", "Display semantic actions"
+];
+
+// Show (truthy) or hide (falsy) the semantic action rows in the ShExC grammar.
+function enableGrammarAnnotations (enable) {
+  const sel = $(".grammarTable tr").not($("tr[style='vertical-align: baseline']"));
+  if (enable)
     sel.show();
-  }
-  $("#toggleGrammar").text(labels[state]);
+  else
+    sel.hide();
+  $("#toggleGrammar").text(GrammarToggleLabels[enable ? 0 : 1]);
+}
+
+function toggleGrammar () {
+  // labels[0] is showing when the semantic actions are displayed
+  const showing = GrammarToggleLabels.indexOf($("#toggleGrammar").text()) === 0;
+  enableGrammarAnnotations(!showing);
   return false;
 }
 
