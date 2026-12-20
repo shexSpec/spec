@@ -26,11 +26,11 @@
   "homepage": "https://github.com/shexSpec/spec#readme",
   "devDependencies": {
     "@rollup/plugin-commonjs": "^28.0.6",
-    "@rollup/plugin-node-resolve": "^16.0.1",
-    "@rollup/plugin-terser": "^1.0.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-terser": "^1.1.0",
     "@shexjs/parser": "^1.0.0-alpha.28",
     "jsdom": "^31.3.0",
-    "respec": "^37.5.0",
+    "respec": "^37.11.1",
     "rollup": "^4.59.0",
     "vnu-jar": "^21.10.12"
   }
