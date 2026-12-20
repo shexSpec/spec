@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Rebuild dist/shexParser.es.js from the installed @shexjs/parser, rollup
+      # and plugins, so a bump to any of them is tested by what it builds.
+      - run: npm run rollup
+
+      # scripts.js on index.html, algorithms.html and API.html (jsdom): every
+      # complete example's ShExJ and ShExC parse to the same schema, and the
+      # ReSpec hooks (doStuff, beforeSave, pin highlighting, unComment,
+      # highlightShExC) do what the pages rely on. See test/.
+      - run: npm run test:js
