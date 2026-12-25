@@ -30,8 +30,8 @@
     "@rollup/plugin-terser": "^1.1.0",
     "@shexjs/parser": "^1.0.0-alpha.33",
     "jsdom": "^31.3.0",
-    "respec": "^37.11.1",
-    "rollup": "^5.0.0",
-    "vnu-jar": "^26.12.17"
+    "respec": "^37.12.0",
+    "rollup": "^5.2.1",
+    "vnu-jar": "^26.12.22"
   }
 }
